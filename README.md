@@ -23,7 +23,7 @@
 | Product | Status | Stack | Description | Links |
 | --- | --- | --- | --- | --- |
 | **e-Wallet** | `Release` | Kotlin Multiplatform · Compose | Flagship digital card, smart pass, ticket, and multi-currency wallet with biometric security (`20K+` downloads). | [Website](https://wallet.doxart.net) · [Google Play](https://play.google.com/store/apps/details?id=com.doxart.easywallet) |
-| **AuraKit Compose** | `Alpha` (`0.0.1-alpha09`) | Kotlin · Jetpack Compose | Open-source Frost Glass UI system for Android & iOS with spring physics and 2-stage morphing sheets. | [Repo](https://github.com/doxart/AuraKit) · [Docs](https://kit.doxart.net/docs) |
+| **AuraKit Compose** | `Alpha` (`0.0.1-alpha10`) | Kotlin · Jetpack Compose | Open-source Frost Glass UI system for Android & iOS with spring physics and 2-stage morphing sheets. | [Repo](https://github.com/doxart/AuraKit) · [Docs](https://kit.doxart.net/docs) |
 | **AuraKit Web** | `Alpha` (`0.0.1-alpha01`) | React · Pure CSS Layers | Modular Frost Glass web UI primitives (`@doxart/aurakit-web`) unified with AuraKit Compose tokens. | [Repo](https://github.com/doxart/AuraKit-Web) · [Portal](https://kit.doxart.net) |
 | **Wareflow** | `In Development` | React · Node.js · Cloud | High-speed headless content management platform built for modern teams. | [Preview](https://wareflow.doxart.net) |
 
