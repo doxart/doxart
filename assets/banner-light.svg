@@ -1,0 +1,70 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgLight" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6F5F4"/>
+      <stop offset="100%" stop-color="#ECECF9"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 60) rotate(135) scale(360 280)">
+      <stop offset="0%" stop-color="#6360F1" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#9B5DE5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#9B5DE5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 245) rotate(45) scale(260 180)">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B4CF5"/>
+      <stop offset="50%" stop-color="#9B5DE5"/>
+      <stop offset="100%" stop-color="#F15BB5"/>
+    </linearGradient>
+    <linearGradient id="iconBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140D68"/>
+      <stop offset="100%" stop-color="#0B0747"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="24" fill="url(#bgLight)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#glow1)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="23.25" stroke="#E7E5E4" stroke-width="1.5"/>
+
+  <!-- Subtle architectural frost cards on right -->
+  <g opacity="0.92">
+    <rect x="855" y="42" width="286" height="196" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="881" cy="66" r="5" fill="#FF5F56"/>
+    <circle cx="899" cy="66" r="5" fill="#FFBD2E"/>
+    <circle cx="917" cy="66" r="5" fill="#27C93F"/>
+    <text x="1118" y="70" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">doxart.manifest.ts</text>
+    <line x1="875" y1="84" x2="1121" y2="84" stroke="#ECEAE7" stroke-width="1"/>
+    <text x="876" y="110" fill="#6360F1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">studio<tspan fill="#71717A">: </tspan><tspan fill="#0D0D10">"doxart"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="876" y="135" fill="#6360F1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">flagship<tspan fill="#71717A">: </tspan><tspan fill="#0D0D10">"e-Wallet"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="876" y="160" fill="#6360F1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">uiKit<tspan fill="#71717A">: </tspan><tspan fill="#5B4CF5">"AuraKit"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="876" y="185" fill="#6360F1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">targets<tspan fill="#71717A">: </tspan><tspan fill="#0D0D10">["Android","iOS","Web"]</tspan></text>
+    <rect x="876" y="201" width="106" height="22" rx="11" fill="#0B0747"/>
+    <text x="929" y="216" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">20K+ Downloads</text>
+    <rect x="990" y="201" width="96" height="22" rx="11" fill="#EEF0FF"/>
+    <text x="1038" y="216" text-anchor="middle" fill="#4338CA" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="600">15+ Products</text>
+  </g>
+
+  <!-- Brand Icon (Interlocking Doxart Rings) -->
+  <g transform="translate(56 48)">
+    <rect width="58" height="58" rx="15" fill="url(#iconBg)"/>
+    <rect x="13" y="18" width="20" height="22" rx="10" stroke="#FFFFFF" stroke-width="5.2"/>
+    <rect x="25" y="18" width="20" height="22" rx="10" stroke="#FFFFFF" stroke-width="5.2"/>
+  </g>
+
+  <!-- Terminal Wordmark -->
+  <text x="130" y="88" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">&gt;</text>
+  <text x="156" y="90" fill="#0D0D10" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.03em">doxart</text>
+  <rect x="280" y="86" width="16" height="4" rx="2" fill="#6360F1"/>
+
+  <!-- Main Headline & Subtitle -->
+  <text x="56" y="156" fill="#0D0D10" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.03em">Digital solutions for a connected world.</text>
+  <text x="56" y="191" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Independent digital product studio crafting mobile apps, Frost Glass UI kits, and high-speed web platforms.</text>
+
+  <!-- Bottom Accent & Pills -->
+  <rect x="56" y="218" width="96" height="4" rx="2" fill="url(#accentBar)"/>
+  <text x="168" y="224" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">doxart.net  ·  kit.doxart.net  ·  wallet.doxart.net</text>
+</svg>
